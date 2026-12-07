@@ -3,11 +3,11 @@
   "clan": {
     "tag": "#P2VPUYUU",
     "name": "The Exiled",
-    "members": 35,
-    "clanWarTrophies": 3525,
+    "members": 32,
+    "clanWarTrophies": 3425,
     "description": "We war. We expect 4 attacks every war day. Total 16 per week. Come join and war with us. code: RoyaleAPI"
   },
-  "syncedAt": "2026-12-06T18:49:10.411Z",
+  "syncedAt": "2026-12-07T23:58:00.539Z",
   "members": {
     "#8U0V2Y08P": {
       "tag": "#8U0V2Y08P",
@@ -15,9 +15,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T06:40:31.000Z",
+      "lastSeen": "2026-12-07T23:41:30.000Z",
       "trophies": 14000,
-      "donations": 42,
+      "donations": 0,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -38,9 +38,9 @@
       "role": "elder",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T18:14:16.000Z",
+      "lastSeen": "2026-12-07T23:14:22.000Z",
       "trophies": 14000,
-      "donations": 534,
+      "donations": 67,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -56,9 +56,9 @@
       "role": "leader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T15:33:10.000Z",
+      "lastSeen": "2026-12-07T19:23:37.000Z",
       "trophies": 14000,
-      "donations": 210,
+      "donations": 30,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -117,9 +117,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T18:18:35.000Z",
+      "lastSeen": "2026-12-07T22:18:04.000Z",
       "trophies": 14000,
-      "donations": 104,
+      "donations": 62,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -154,9 +154,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T17:48:39.000Z",
+      "lastSeen": "2026-12-07T21:46:39.000Z",
       "trophies": 14000,
-      "donations": 16,
+      "donations": 36,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -196,9 +196,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T17:51:36.000Z",
+      "lastSeen": "2026-12-07T20:21:32.000Z",
       "trophies": 14000,
-      "donations": 168,
+      "donations": 8,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -330,9 +330,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T18:35:28.000Z",
+      "lastSeen": "2026-12-07T21:34:05.000Z",
       "trophies": 14000,
-      "donations": 325,
+      "donations": 46,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -353,9 +353,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T15:20:11.000Z",
+      "lastSeen": "2026-12-07T22:14:04.000Z",
       "trophies": 14000,
-      "donations": 336,
+      "donations": 104,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -467,9 +467,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T14:25:30.000Z",
+      "lastSeen": "2026-12-07T23:54:29.000Z",
       "trophies": 14000,
-      "donations": 379,
+      "donations": 56,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -523,9 +523,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T13:41:59.000Z",
-      "trophies": 13718,
-      "donations": 202,
+      "lastSeen": "2026-12-07T15:44:51.000Z",
+      "trophies": 13689,
+      "donations": 0,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -591,7 +591,7 @@
       "firstSeen": "2026-09-14T03:56:15.089Z",
       "lastSeen": "2026-12-06T04:28:30.000Z",
       "trophies": 12977,
-      "donations": 32,
+      "donations": 0,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -609,7 +609,7 @@
       "firstSeen": "2026-09-14T03:56:15.089Z",
       "lastSeen": "2026-12-06T17:00:35.000Z",
       "trophies": 14000,
-      "donations": 112,
+      "donations": 0,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -668,9 +668,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T18:34:21.000Z",
+      "lastSeen": "2026-12-07T17:48:33.000Z",
       "trophies": 13004,
-      "donations": 50,
+      "donations": 18,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -686,9 +686,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T15:40:47.000Z",
+      "lastSeen": "2026-12-07T13:20:47.000Z",
       "trophies": 13121,
-      "donations": 250,
+      "donations": 26,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -704,9 +704,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T15:09:23.000Z",
-      "trophies": 13105,
-      "donations": 312,
+      "lastSeen": "2026-12-07T22:08:03.000Z",
+      "trophies": 13170,
+      "donations": 38,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -722,9 +722,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T15:08:31.000Z",
-      "trophies": 13252,
-      "donations": 558,
+      "lastSeen": "2026-12-07T23:23:50.000Z",
+      "trophies": 13311,
+      "donations": 80,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -759,9 +759,9 @@
       "role": "coLeader",
       "joinedAt": "2026-12-03T12:47:18.887Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-05T18:30:42.000Z",
+      "lastSeen": "2026-12-07T04:20:17.000Z",
       "trophies": 13829,
-      "donations": 118,
+      "donations": 0,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -851,9 +851,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-05T06:35:12.000Z",
+      "lastSeen": "2026-12-06T23:47:15.000Z",
       "trophies": 12230,
-      "donations": 38,
+      "donations": 0,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -879,9 +879,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T06:46:28.000Z",
+      "lastSeen": "2026-12-07T16:09:20.000Z",
       "trophies": 11204,
-      "donations": 76,
+      "donations": 0,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -902,9 +902,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T17:08:19.000Z",
-      "trophies": 12122,
-      "donations": 38,
+      "lastSeen": "2026-12-07T22:05:47.000Z",
+      "trophies": 12007,
+      "donations": 0,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -925,9 +925,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T16:12:39.000Z",
-      "trophies": 10883,
-      "donations": 60,
+      "lastSeen": "2026-12-07T14:35:43.000Z",
+      "trophies": 10915,
+      "donations": 27,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -948,9 +948,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T18:23:45.000Z",
+      "lastSeen": "2026-12-07T18:37:21.000Z",
       "trophies": 10521,
-      "donations": 126,
+      "donations": 10,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -966,9 +966,9 @@
       "role": "elder",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-05T20:21:51.000Z",
+      "lastSeen": "2026-12-07T18:50:17.000Z",
       "trophies": 12367,
-      "donations": 46,
+      "donations": 10,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -984,9 +984,9 @@
       "role": "elder",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T12:15:40.000Z",
+      "lastSeen": "2026-12-07T00:05:38.000Z",
       "trophies": 10213,
-      "donations": 34,
+      "donations": 16,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -1007,7 +1007,7 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-06T13:03:26.000Z",
+      "lastSeen": "2026-12-07T23:27:54.000Z",
       "trophies": 13441,
       "donations": 0,
       "expLevel": 0,
@@ -1025,9 +1025,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-05T16:25:19.000Z",
+      "lastSeen": "2026-12-07T21:34:56.000Z",
       "trophies": 11307,
-      "donations": 346,
+      "donations": 52,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -1062,9 +1062,9 @@
       "role": "elder",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-05T01:17:42.000Z",
+      "lastSeen": "2026-12-06T20:58:01.000Z",
       "trophies": 3460,
-      "donations": 32,
+      "donations": 0,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -1230,12 +1230,12 @@
     "#88JQC8VRP": {
       "tag": "#88JQC8VRP",
       "name": "Sajan4AA",
-      "role": "elder",
+      "role": "member",
       "joinedAt": "2026-09-22T15:07:07.491Z",
       "firstSeen": "2026-09-22T15:07:07.491Z",
       "lastSeen": "2026-12-04T13:38:35.000Z",
       "trophies": 11853,
-      "donations": 16,
+      "donations": 0,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -1247,6 +1247,11 @@
           "at": "2026-10-05T19:21:46.591Z",
           "from": "member",
           "to": "elder"
+        },
+        {
+          "at": "2026-12-07T23:58:00.539Z",
+          "from": "elder",
+          "to": "member"
         }
       ]
     },
@@ -1425,7 +1430,7 @@
       "firstSeen": "2026-10-09T17:07:56.150Z",
       "lastSeen": "2026-12-06T15:21:16.000Z",
       "trophies": 8568,
-      "donations": 26,
+      "donations": 0,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -1818,9 +1823,9 @@
       "role": "member",
       "joinedAt": "2026-11-17T19:16:39.236Z",
       "firstSeen": "2026-11-17T19:16:39.236Z",
-      "lastSeen": "2026-12-05T18:43:13.000Z",
+      "lastSeen": "2026-12-07T04:26:06.000Z",
       "trophies": 13990,
-      "donations": 34,
+      "donations": 0,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -1859,13 +1864,14 @@
       "trophies": 13669,
       "donations": 24,
       "expLevel": 0,
-      "status": "active",
+      "status": "departed",
       "roleHistory": [
         {
           "at": "2026-11-23T22:10:27.158Z",
           "to": "member"
         }
-      ]
+      ],
+      "departedAt": "2026-12-07T23:58:00.539Z"
     },
     "#L9L2J2GUR": {
       "tag": "#L9L2J2GUR",
@@ -1873,9 +1879,9 @@
       "role": "member",
       "joinedAt": "2026-11-25T20:03:18.894Z",
       "firstSeen": "2026-11-25T20:03:18.894Z",
-      "lastSeen": "2026-12-06T17:38:07.000Z",
-      "trophies": 13382,
-      "donations": 530,
+      "lastSeen": "2026-12-07T20:00:37.000Z",
+      "trophies": 13410,
+      "donations": 34,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -1910,9 +1916,9 @@
       "role": "member",
       "joinedAt": "2026-11-26T19:45:05.477Z",
       "firstSeen": "2026-11-26T19:45:05.477Z",
-      "lastSeen": "2026-12-06T17:13:46.000Z",
-      "trophies": 9777,
-      "donations": 319,
+      "lastSeen": "2026-12-07T21:33:09.000Z",
+      "trophies": 10020,
+      "donations": 56,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -1932,13 +1938,14 @@
       "trophies": 12568,
       "donations": 20,
       "expLevel": 0,
-      "status": "active",
+      "status": "departed",
       "roleHistory": [
         {
           "at": "2026-12-03T12:47:18.887Z",
           "to": "member"
         }
-      ]
+      ],
+      "departedAt": "2026-12-07T23:58:00.539Z"
     },
     "#82UCQ9PL": {
       "tag": "#82UCQ9PL",
@@ -1950,13 +1957,14 @@
       "trophies": 12333,
       "donations": 39,
       "expLevel": 0,
-      "status": "active",
+      "status": "departed",
       "roleHistory": [
         {
           "at": "2026-12-03T12:47:18.887Z",
           "to": "member"
         }
-      ]
+      ],
+      "departedAt": "2026-12-07T23:58:00.539Z"
     }
   },
   "wars": [
@@ -6305,511 +6313,175 @@
       }
     },
     {
-      "id": "#P2VPUYUU-current-4",
+      "id": "#P2VPUYUU-current-0",
       "createdDate": "2026-09-14T03:56:15.089Z",
       "rank": null,
-      "clanFame": 60950,
+      "clanFame": 0,
       "clanRepair": 0,
       "complete": false,
-      "periodType": "colosseum",
-      "periodIndex": 34,
+      "periodType": "training",
+      "periodIndex": 0,
       "participants": {
-        "#QVC2YCU": {
-          "name": "Drew1969",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#82UCQ9PL": {
-          "name": "Joseca6",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#VCPL09RP0": {
-          "name": "insanejoe",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#8U2YGYU8Q": {
-          "name": "<c5>Ak47",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#UGLJC2JVY": {
-          "name": "lil.me228",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#8UQY998V": {
-          "name": "nom",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#L2VJ0R02V": {
-          "name": "Chicken Wing",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#8YY0VRJQ8": {
-          "name": "cr4zy lil Angel",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#U8J8LGVVJ": {
-          "name": "DrM",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#PGQQ22C02": {
-          "name": "ancientancient",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#UQQV2Y20J": {
-          "name": "GCdraz",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#VVR8VJL9": {
-          "name": "Horizon",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#R9PQ0YQRL": {
-          "name": "zelesx:v",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#92UJGYCC": {
-          "name": "Madkiller-",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#L9LGLCGUR": {
-          "name": "Nagato",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#Y0Q2CUYU": {
-          "name": "Panda",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#2VLJUCQLL": {
-          "name": "elite~haddes",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#V90Q92QP8": {
-          "name": "ALuckyDucky",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#208RJGR08V": {
-          "name": "Kul79",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#PGCJJV9LJ": {
-          "name": "Tomitokasz",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#YJ0YLLP08": {
-          "name": "mille",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#UPPYQPQ2R": {
-          "name": "JEFFER_A❤",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#8Y8LCPVLU": {
-          "name": "LITTLE MARCEL☠️",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#U2YPY808R": {
-          "name": "JASSIN",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#8PUR02YVP": {
-          "name": "ASawesome",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#U0RC8P2RL": {
-          "name": "Calier",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#RRYCCVUJL": {
-          "name": "L I N",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#UY9VQ9LLQ": {
-          "name": "ChemicalCringe",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#8U82RUUV": {
-          "name": "Maik",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#VLVCRYLJ8": {
-          "name": "N8thegr8",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#209LVJJJL8": {
-          "name": "gaara",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#C2PC9YPC": {
-          "name": "Bruegg",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#YP0VR89RQ": {
-          "name": "blak whispr",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#VPGUYJU08": {
-          "name": "Isayuhh12",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#VVQGRVCCL": {
-          "name": "Kenji CR",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#20GYCCJGL0": {
-          "name": "67",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#U209QC89C": {
-          "name": "Lone Wolf",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#20CG2Q288J": {
-          "name": "Coldfusion14",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#U8LGL0CUU": {
-          "name": "Jonathan",
-          "fame": 100,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 1
-        },
-        "#88JQC8VRP": {
-          "name": "Sajan4AA",
-          "fame": 100,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 1
-        },
-        "#80LVL0J8J": {
-          "name": "Yammy",
-          "fame": 300,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 3
-        },
-        "#PJ80RJJYY": {
-          "name": "Jose Manuel",
-          "fame": 500,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 4
-        },
-        "#VQQ8U0Q22": {
-          "name": "baba900001",
-          "fame": 900,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 4
-        },
-        "#8U0V2Y08P": {
-          "name": "red reaper",
-          "fame": 1000,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 8
-        },
-        "#LRR08L2P8": {
-          "name": "The Slickster",
-          "fame": 1100,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 8
-        },
-        "#P0P80YJ8": {
-          "name": "brandon",
-          "fame": 1200,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 9
-        },
-        "#RGY9R82RL": {
-          "name": "OMGUGuysTacos!",
-          "fame": 1200,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 11
-        },
-        "#V8LQRGYPJ": {
-          "name": "chencho20",
-          "fame": 1350,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 8
-        },
-        "#P9YPJ80P": {
-          "name": "Snowwman",
-          "fame": 1800,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 11
-        },
         "#8Y0J8GJP": {
           "name": "stinkFoot",
-          "fame": 2000,
+          "fame": 0,
           "repairPoints": 0,
           "boatAttacks": 0,
-          "decksUsed": 11
+          "decksUsed": 0
         },
         "#9GRVGYPY": {
           "name": "vinsonius",
-          "fame": 2000,
+          "fame": 0,
           "repairPoints": 0,
           "boatAttacks": 0,
-          "decksUsed": 15
+          "decksUsed": 0
         },
-        "#Y08UGJC2": {
-          "name": "CowXD",
-          "fame": 2000,
+        "#P0P80YJ8": {
+          "name": "brandon",
+          "fame": 0,
           "repairPoints": 0,
           "boatAttacks": 0,
-          "decksUsed": 10
-        },
-        "#YURV9890": {
-          "name": "Ronin13",
-          "fame": 2000,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 12
-        },
-        "#9C20U8V9Y": {
-          "name": "WillySquilly",
-          "fame": 2000,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 12
-        },
-        "#Q8JRPQC": {
-          "name": "Beerman",
-          "fame": 2000,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 13
-        },
-        "#2URG2PLL8": {
-          "name": "Gonzo32",
-          "fame": 2000,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 12
-        },
-        "#2002GU2GPR": {
-          "name": "chsrlesx7",
-          "fame": 2050,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 12
-        },
-        "#8QRYGGQQG": {
-          "name": "nicbracor",
-          "fame": 2050,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 12
-        },
-        "#LL8QU8L2": {
-          "name": "Fred",
-          "fame": 2050,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 12
-        },
-        "#L9L2J2GUR": {
-          "name": "shrafi",
-          "fame": 2100,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 15
-        },
-        "#GJ8G2PCJ": {
-          "name": "Dr Giggle Fight",
-          "fame": 2100,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 12
-        },
-        "#JL0J8CYGQ": {
-          "name": "Drew1969",
-          "fame": 2150,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 12
-        },
-        "#9V8GVCY2": {
-          "name": "Ozymandias",
-          "fame": 2200,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 16
-        },
-        "#2228RJJ88": {
-          "name": "Old Gregg",
-          "fame": 2700,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 16
-        },
-        "#RV9GUGRC": {
-          "name": "poe",
-          "fame": 2700,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 15
-        },
-        "#VP9PLJVYY": {
-          "name": "tear70",
-          "fame": 2750,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 16
-        },
-        "#28C8U890": {
-          "name": "RevoltinBlob",
-          "fame": 2800,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 16
-        },
-        "#9G9VUVRP": {
-          "name": "ClockworkSolo",
-          "fame": 2900,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 16
-        },
-        "#2R8Y8RLR2": {
-          "name": "Biggs",
-          "fame": 2900,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 16
-        },
-        "#R0LQ2YLG": {
-          "name": "AlonsoGamerYT",
-          "fame": 2900,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 16
+          "decksUsed": 0
         },
         "#P082PRG0": {
           "name": "Rip$$$",
-          "fame": 3050,
+          "fame": 0,
           "repairPoints": 0,
           "boatAttacks": 0,
-          "decksUsed": 16
+          "decksUsed": 0
+        },
+        "#9G9VUVRP": {
+          "name": "ClockworkSolo",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#2228RJJ88": {
+          "name": "Old Gregg",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#V8LQRGYPJ": {
+          "name": "chencho20",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#L9L2J2GUR": {
+          "name": "shrafi",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#9V8GVCY2": {
+          "name": "Ozymandias",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#2R8Y8RLR2": {
+          "name": "Biggs",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#VP9PLJVYY": {
+          "name": "tear70",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#28C8U890": {
+          "name": "RevoltinBlob",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#9C20U8V9Y": {
+          "name": "WillySquilly",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#Q8JRPQC": {
+          "name": "Beerman",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#R0LQ2YLG": {
+          "name": "AlonsoGamerYT",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#2002GU2GPR": {
+          "name": "chsrlesx7",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#P9YPJ80P": {
+          "name": "Snowwman",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#2URG2PLL8": {
+          "name": "Gonzo32",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#8QRYGGQQG": {
+          "name": "nicbracor",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#8U0V2Y08P": {
+          "name": "red reaper",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#RV9GUGRC": {
+          "name": "poe",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#GJ8G2PCJ": {
+          "name": "Dr Giggle Fight",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#LL8QU8L2": {
+          "name": "Fred",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
         }
       }
     },
@@ -12302,6 +11974,516 @@
           "decksUsed": 16
         }
       }
+    },
+    {
+      "id": "138-4",
+      "seasonId": 138,
+      "sectionIndex": 4,
+      "createdDate": "2026-12-07T09:50:04.000Z",
+      "rank": 5,
+      "trophyChange": -100,
+      "clanFame": 71050,
+      "clanRepair": 0,
+      "complete": true,
+      "participants": {
+        "#QVC2YCU": {
+          "name": "Drew1969",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#82UCQ9PL": {
+          "name": "Joseca6",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#VCPL09RP0": {
+          "name": "insanejoe",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#8U2YGYU8Q": {
+          "name": "<c5>Ak47",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#UGLJC2JVY": {
+          "name": "lil.me228",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#8UQY998V": {
+          "name": "nom",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#L2VJ0R02V": {
+          "name": "Chicken Wing",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#8YY0VRJQ8": {
+          "name": "cr4zy lil Angel",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#U8J8LGVVJ": {
+          "name": "DrM",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#PGQQ22C02": {
+          "name": "ancientancient",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#UQQV2Y20J": {
+          "name": "GCdraz",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#VVR8VJL9": {
+          "name": "Horizon",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#R9PQ0YQRL": {
+          "name": "zelesx:v",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#92UJGYCC": {
+          "name": "Madkiller-",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#L9LGLCGUR": {
+          "name": "Nagato",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#Y0Q2CUYU": {
+          "name": "Panda",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#2VLJUCQLL": {
+          "name": "elite~haddes",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#V90Q92QP8": {
+          "name": "ALuckyDucky",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#208RJGR08V": {
+          "name": "Kul79",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#PGCJJV9LJ": {
+          "name": "Tomitokasz",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#YJ0YLLP08": {
+          "name": "mille",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#UPPYQPQ2R": {
+          "name": "JEFFER_A❤",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#8Y8LCPVLU": {
+          "name": "LITTLE MARCEL☠️",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#U2YPY808R": {
+          "name": "JASSIN",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#8PUR02YVP": {
+          "name": "ASawesome",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#U0RC8P2RL": {
+          "name": "Calier",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#RRYCCVUJL": {
+          "name": "L I N",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#UY9VQ9LLQ": {
+          "name": "ChemicalCringe",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#8U82RUUV": {
+          "name": "Maik",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#VLVCRYLJ8": {
+          "name": "N8thegr8",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#209LVJJJL8": {
+          "name": "gaara",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#C2PC9YPC": {
+          "name": "Bruegg",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#YP0VR89RQ": {
+          "name": "blak whispr",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#VPGUYJU08": {
+          "name": "Isayuhh12",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#VVQGRVCCL": {
+          "name": "Kenji CR",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#20GYCCJGL0": {
+          "name": "67",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#U209QC89C": {
+          "name": "Lone Wolf",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#20CG2Q288J": {
+          "name": "Coldfusion14",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0
+        },
+        "#U8LGL0CUU": {
+          "name": "Jonathan",
+          "fame": 100,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 1
+        },
+        "#88JQC8VRP": {
+          "name": "Sajan4AA",
+          "fame": 100,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 1
+        },
+        "#PJ80RJJYY": {
+          "name": "Jose Manuel",
+          "fame": 1100,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 8
+        },
+        "#P0P80YJ8": {
+          "name": "brandon",
+          "fame": 1200,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 9
+        },
+        "#80LVL0J8J": {
+          "name": "Yammy",
+          "fame": 1200,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 7
+        },
+        "#RGY9R82RL": {
+          "name": "OMGUGuysTacos!",
+          "fame": 1200,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 11
+        },
+        "#VQQ8U0Q22": {
+          "name": "baba900001",
+          "fame": 1400,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 8
+        },
+        "#LRR08L2P8": {
+          "name": "The Slickster",
+          "fame": 1700,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12
+        },
+        "#8U0V2Y08P": {
+          "name": "red reaper",
+          "fame": 1900,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12
+        },
+        "#Y08UGJC2": {
+          "name": "CowXD",
+          "fame": 2000,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 10
+        },
+        "#YURV9890": {
+          "name": "Ronin13",
+          "fame": 2000,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12
+        },
+        "#2URG2PLL8": {
+          "name": "Gonzo32",
+          "fame": 2000,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12
+        },
+        "#V8LQRGYPJ": {
+          "name": "chencho20",
+          "fame": 2150,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12
+        },
+        "#8Y0J8GJP": {
+          "name": "stinkFoot",
+          "fame": 2200,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12
+        },
+        "#9GRVGYPY": {
+          "name": "vinsonius",
+          "fame": 2200,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#9V8GVCY2": {
+          "name": "Ozymandias",
+          "fame": 2200,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#L9L2J2GUR": {
+          "name": "shrafi",
+          "fame": 2300,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#JL0J8CYGQ": {
+          "name": "Drew1969",
+          "fame": 2350,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 14
+        },
+        "#Q8JRPQC": {
+          "name": "Beerman",
+          "fame": 2500,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#P9YPJ80P": {
+          "name": "Snowwman",
+          "fame": 2600,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 15
+        },
+        "#GJ8G2PCJ": {
+          "name": "Dr Giggle Fight",
+          "fame": 2600,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#2228RJJ88": {
+          "name": "Old Gregg",
+          "fame": 2700,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#RV9GUGRC": {
+          "name": "poe",
+          "fame": 2700,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 15
+        },
+        "#VP9PLJVYY": {
+          "name": "tear70",
+          "fame": 2750,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#LL8QU8L2": {
+          "name": "Fred",
+          "fame": 2750,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#28C8U890": {
+          "name": "RevoltinBlob",
+          "fame": 2800,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#9C20U8V9Y": {
+          "name": "WillySquilly",
+          "fame": 2800,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#8QRYGGQQG": {
+          "name": "nicbracor",
+          "fame": 2850,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#9G9VUVRP": {
+          "name": "ClockworkSolo",
+          "fame": 2900,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#2R8Y8RLR2": {
+          "name": "Biggs",
+          "fame": 2900,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#R0LQ2YLG": {
+          "name": "AlonsoGamerYT",
+          "fame": 2900,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#2002GU2GPR": {
+          "name": "chsrlesx7",
+          "fame": 2950,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        },
+        "#P082PRG0": {
+          "name": "Rip$$$",
+          "fame": 3050,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 16
+        }
+      }
     }
   ],
   "events": [
@@ -13898,6 +14080,39 @@
       "tag": "#JL0J8CYGQ",
       "name": "Drew1969",
       "detail": "member -> coLeader"
+    },
+    {
+      "at": "2026-12-07T23:58:01.427Z",
+      "type": "demote",
+      "tag": "#88JQC8VRP",
+      "name": "Sajan4AA",
+      "detail": "elder -> member"
+    },
+    {
+      "at": "2026-12-07T23:58:01.427Z",
+      "type": "leave",
+      "tag": "#U8LGL0CUU",
+      "name": "Jonathan",
+      "detail": "Left or was removed (was member)"
+    },
+    {
+      "at": "2026-12-07T23:58:01.427Z",
+      "type": "leave",
+      "tag": "#209LVJJJL8",
+      "name": "gaara",
+      "detail": "Left or was removed (was member)"
+    },
+    {
+      "at": "2026-12-07T23:58:01.427Z",
+      "type": "leave",
+      "tag": "#82UCQ9PL",
+      "name": "Joseca6",
+      "detail": "Left or was removed (was member)"
+    },
+    {
+      "at": "2026-12-07T23:58:01.427Z",
+      "type": "war-recorded",
+      "detail": "War 138-4 finished rank 5"
     }
   ]
 }

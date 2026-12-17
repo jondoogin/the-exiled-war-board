@@ -7,7 +7,7 @@
     "clanWarTrophies": 3405,
     "description": "We war. We expect 4 attacks every war day. Total 16 per week. Come join and war with us. code: RoyaleAPI"
   },
-  "syncedAt": "2026-12-16T19:59:39.354Z",
+  "syncedAt": "2026-12-17T16:48:25.437Z",
   "members": {
     "#8U0V2Y08P": {
       "tag": "#8U0V2Y08P",
@@ -15,9 +15,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T18:32:05.000Z",
+      "lastSeen": "2026-12-17T16:07:34.000Z",
       "trophies": 14000,
-      "donations": 0,
+      "donations": 18,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -57,9 +57,9 @@
       "role": "leader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T13:23:40.000Z",
+      "lastSeen": "2026-12-17T13:56:09.000Z",
       "trophies": 14000,
-      "donations": 26,
+      "donations": 42,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -118,7 +118,7 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T19:57:50.000Z",
+      "lastSeen": "2026-12-17T12:09:29.000Z",
       "trophies": 14000,
       "donations": 67,
       "expLevel": 0,
@@ -155,9 +155,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T00:16:35.000Z",
+      "lastSeen": "2026-12-17T14:46:05.000Z",
       "trophies": 14000,
-      "donations": 58,
+      "donations": 102,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -336,9 +336,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T19:53:46.000Z",
+      "lastSeen": "2026-12-17T01:03:44.000Z",
       "trophies": 14000,
-      "donations": 130,
+      "donations": 168,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -359,9 +359,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T06:38:31.000Z",
+      "lastSeen": "2026-12-17T15:18:31.000Z",
       "trophies": 14000,
-      "donations": 52,
+      "donations": 124,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -473,9 +473,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T18:46:10.000Z",
+      "lastSeen": "2026-12-17T15:21:55.000Z",
       "trophies": 14000,
-      "donations": 116,
+      "donations": 186,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -529,9 +529,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T12:05:52.000Z",
+      "lastSeen": "2026-12-17T15:55:24.000Z",
       "trophies": 13693,
-      "donations": 70,
+      "donations": 98,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -613,9 +613,9 @@
       "role": "elder",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T05:26:07.000Z",
+      "lastSeen": "2026-12-17T15:38:08.000Z",
       "trophies": 14000,
-      "donations": 16,
+      "donations": 26,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -674,9 +674,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T13:33:56.000Z",
+      "lastSeen": "2026-12-17T13:31:55.000Z",
       "trophies": 13004,
-      "donations": 16,
+      "donations": 24,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -692,7 +692,7 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T18:51:28.000Z",
+      "lastSeen": "2026-12-16T23:15:06.000Z",
       "trophies": 13160,
       "donations": 40,
       "expLevel": 0,
@@ -710,9 +710,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T15:30:42.000Z",
-      "trophies": 13318,
-      "donations": 120,
+      "lastSeen": "2026-12-17T16:48:26.000Z",
+      "trophies": 13378,
+      "donations": 230,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -728,9 +728,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T19:37:58.000Z",
-      "trophies": 13199,
-      "donations": 196,
+      "lastSeen": "2026-12-17T13:55:17.000Z",
+      "trophies": 13254,
+      "donations": 274,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -908,9 +908,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T04:44:56.000Z",
+      "lastSeen": "2026-12-17T14:04:07.000Z",
       "trophies": 12030,
-      "donations": 69,
+      "donations": 95,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -954,9 +954,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T18:11:20.000Z",
+      "lastSeen": "2026-12-16T22:35:59.000Z",
       "trophies": 10521,
-      "donations": 32,
+      "donations": 60,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -1013,9 +1013,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T16:15:58.000Z",
-      "trophies": 13651,
-      "donations": 1,
+      "lastSeen": "2026-12-17T16:44:11.000Z",
+      "trophies": 13710,
+      "donations": 9,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -1031,9 +1031,9 @@
       "role": "coLeader",
       "joinedAt": "2026-09-14T03:56:15.089Z",
       "firstSeen": "2026-09-14T03:56:15.089Z",
-      "lastSeen": "2026-12-16T18:54:28.000Z",
-      "trophies": 11258,
-      "donations": 76,
+      "lastSeen": "2026-12-17T14:30:40.000Z",
+      "trophies": 11197,
+      "donations": 104,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -1239,7 +1239,7 @@
       "role": "member",
       "joinedAt": "2026-09-22T15:07:07.491Z",
       "firstSeen": "2026-09-22T15:07:07.491Z",
-      "lastSeen": "2026-12-14T11:03:49.000Z",
+      "lastSeen": "2026-12-17T15:36:59.000Z",
       "trophies": 11915,
       "donations": 0,
       "expLevel": 0,
@@ -1829,9 +1829,9 @@
       "role": "member",
       "joinedAt": "2026-11-17T19:16:39.236Z",
       "firstSeen": "2026-11-17T19:16:39.236Z",
-      "lastSeen": "2026-12-16T08:44:26.000Z",
+      "lastSeen": "2026-12-17T13:48:53.000Z",
       "trophies": 13990,
-      "donations": 42,
+      "donations": 58,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -1885,9 +1885,9 @@
       "role": "member",
       "joinedAt": "2026-11-25T20:03:18.894Z",
       "firstSeen": "2026-11-25T20:03:18.894Z",
-      "lastSeen": "2026-12-16T17:11:06.000Z",
-      "trophies": 13531,
-      "donations": 92,
+      "lastSeen": "2026-12-17T13:20:30.000Z",
+      "trophies": 13590,
+      "donations": 150,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -1922,9 +1922,9 @@
       "role": "member",
       "joinedAt": "2026-11-26T19:45:05.477Z",
       "firstSeen": "2026-11-26T19:45:05.477Z",
-      "lastSeen": "2026-12-15T21:05:42.000Z",
-      "trophies": 10236,
-      "donations": 56,
+      "lastSeen": "2026-12-17T00:37:41.000Z",
+      "trophies": 10209,
+      "donations": 64,
       "expLevel": 0,
       "status": "active",
       "roleHistory": [
@@ -6325,8 +6325,8 @@
       "clanFame": 0,
       "clanRepair": 0,
       "complete": false,
-      "periodType": "training",
-      "periodIndex": 9,
+      "periodType": "warDay",
+      "periodIndex": 10,
       "participants": {
         "#8Y0J8GJP": {
           "name": "stinkFoot",
@@ -6363,13 +6363,6 @@
           "boatAttacks": 0,
           "decksUsed": 0
         },
-        "#P082PRG0": {
-          "name": "Rip$$$",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
         "#9G9VUVRP": {
           "name": "ClockworkSolo",
           "fame": 0,
@@ -6377,22 +6370,8 @@
           "boatAttacks": 0,
           "decksUsed": 0
         },
-        "#2228RJJ88": {
-          "name": "Old Gregg",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
         "#V8LQRGYPJ": {
           "name": "chencho20",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#L9L2J2GUR": {
-          "name": "shrafi",
           "fame": 0,
           "repairPoints": 0,
           "boatAttacks": 0,
@@ -6426,20 +6405,6 @@
           "boatAttacks": 0,
           "decksUsed": 0
         },
-        "#VP9PLJVYY": {
-          "name": "tear70",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#28C8U890": {
-          "name": "RevoltinBlob",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
         "#9C20U8V9Y": {
           "name": "WillySquilly",
           "fame": 0,
@@ -6449,13 +6414,6 @@
         },
         "#JL0J8CYGQ": {
           "name": "Drew1969",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#Q8JRPQC": {
-          "name": "Beerman",
           "fame": 0,
           "repairPoints": 0,
           "boatAttacks": 0,
@@ -6496,22 +6454,8 @@
           "boatAttacks": 0,
           "decksUsed": 0
         },
-        "#8U0V2Y08P": {
-          "name": "red reaper",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
         "#RGY9R82RL": {
           "name": "OMGUGuysTacos!",
-          "fame": 0,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 0
-        },
-        "#RV9GUGRC": {
-          "name": "poe",
           "fame": 0,
           "repairPoints": 0,
           "boatAttacks": 0,
@@ -6558,6 +6502,62 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0
+        },
+        "#L9L2J2GUR": {
+          "name": "shrafi",
+          "fame": 400,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 3
+        },
+        "#8U0V2Y08P": {
+          "name": "red reaper",
+          "fame": 400,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 4
+        },
+        "#RV9GUGRC": {
+          "name": "poe",
+          "fame": 500,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 4
+        },
+        "#2228RJJ88": {
+          "name": "Old Gregg",
+          "fame": 600,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 4
+        },
+        "#Q8JRPQC": {
+          "name": "Beerman",
+          "fame": 600,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 4
+        },
+        "#P082PRG0": {
+          "name": "Rip$$$",
+          "fame": 700,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 4
+        },
+        "#28C8U890": {
+          "name": "RevoltinBlob",
+          "fame": 700,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 4
+        },
+        "#VP9PLJVYY": {
+          "name": "tear70",
+          "fame": 800,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 4
         }
       }
     },
